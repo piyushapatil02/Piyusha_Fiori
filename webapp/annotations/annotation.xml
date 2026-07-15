@@ -12,6 +12,7 @@
                     <Collection>
                         <PropertyPath>CustomerId</PropertyPath>
                         <PropertyPath>BeginDate</PropertyPath>
+                        <PropertyPath>AgencyId</PropertyPath>
                     </Collection>
                 </Annotation>
                 <Annotation Term="UI.LineItem">
